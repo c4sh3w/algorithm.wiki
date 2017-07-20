@@ -38,4 +38,4 @@ Ah, existe também o Diagrama de Chapin. Este diagrama foi desenvolvido por Nass
 
 Veja abaixo, tanto Diagrama de Chapin como o Fluxograma (Diagrama de bloco) respectivamente referente o mesmo algoritmo:
 
-![](https://photos.google.com/album/AF1QipM27RJjre-pqNJNc7bnon1K59ofrzIbzrlpJdlN/photo/AF1QipNjSfPB0FZyoJvBbl1KyIQqh0_vyhdVqlo0JvQF)
+![](https://drive.google.com/open?id=0B2dzHAzjbFFMdWhyZDFKNGZIaUU)
